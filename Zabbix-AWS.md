@@ -1,4 +1,6 @@
-# aws ec2 describe-instance-status --instance-id  --query InstanceStatuses[*].[InstanceState.Name] --output text
+USEFULL COMMANDS
+
+aws ec2 describe-instance-status --instance-id  --query InstanceStatuses[*].[InstanceState.Name] --output text
 
 aws ec2 describe-instance-status --include-all-instances --query 'InstanceStatuses[*].[InstanceId,InstanceState.Name,AvailabilityZone,InstanceState.Name]' --output text > /tmp/aws_list_output.txt
 
