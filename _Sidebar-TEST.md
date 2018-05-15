@@ -1,1 +1,1 @@
-teerw
+http://www.devops-share.com/remove-a-host-using-zabbix-api/
